@@ -3,7 +3,6 @@ import { motion } from 'motion/react';
 import {
   ArrowUp,
   Github,
-  Linkedin,
   Mail,
   ArrowUpRight,
 } from 'lucide-react';

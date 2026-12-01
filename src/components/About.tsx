@@ -27,7 +27,7 @@ function About() {
 
         <div className="about-banner">
           <img
-            src="public\images\about-banner.png.png"
+            src="/images/about-banner.png.png"
             alt="DadaSaheb Kashid - Frontend Developer"
           />
         </div>
