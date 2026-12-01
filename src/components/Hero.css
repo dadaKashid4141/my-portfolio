@@ -1,0 +1,488 @@
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 75% 45%,
+      rgba(197, 244, 103, 0.07),
+      transparent 35%
+    ),
+    #080808;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* ========================================
+   AMBIENT GLOW EFFECTS
+======================================== */
+
+.hero-glow {
+  position: absolute;
+  z-index: -1;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  filter: blur(110px);
+  pointer-events: none;
+  opacity: 0.17;
+  animation: glowFloat 9s ease-in-out infinite alternate;
+}
+
+.hero-glow-one {
+  top: 10%;
+  right: 8%;
+  background: #a5e64a;
+}
+
+.hero-glow-two {
+  bottom: 0;
+  left: 10%;
+  background: #526caa;
+  animation-delay: -4s;
+}
+
+/* ========================================
+   AVAILABILITY STATUS
+======================================== */
+
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #303a22;
+  border-radius: 30px;
+  padding: 8px 14px;
+  color: #c5f467;
+  font-size: 12px;
+  background: rgba(197, 244, 103, 0.04);
+}
+
+.status-dot,
+.hero-card-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c5f467;
+  box-shadow: 0 0 10px #c5f467;
+}
+
+.status-dot {
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+/* ========================================
+   HERO TYPOGRAPHY
+======================================== */
+
+.hero-eyebrow {
+  color: #c5f467;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero-title {
+  font-size: clamp(43px, 6vw, 76px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 18px 0 25px;
+  color: #f5f5f5;
+}
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #c5f467,
+    #f0ffcf,
+    #a2d84c,
+    #c5f467
+  );
+  background-size: 250% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: gradientMove 6s linear infinite;
+}
+
+.hero-description {
+  max-width: 560px;
+  color: #999;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   HERO BUTTONS
+======================================== */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.hero-actions .btn-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+}
+
+.hero-secondary-btn {
+  color: #eee;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.hero-secondary-btn:hover {
+  color: #c5f467;
+}
+
+/* ========================================
+   SOCIAL LINKS
+======================================== */
+
+.hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 55px;
+  color: #777;
+}
+
+.hero-socials a {
+  display: inline-flex;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-socials a:hover {
+  color: #c5f467;
+  transform: translateY(-3px);
+}
+
+.social-divider {
+  height: 20px;
+  width: 1px;
+  background: #444;
+}
+
+.hero-social-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   DEVELOPER PROFILE CARD
+======================================== */
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 370px;
+  padding: 30px;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #171717, #0d0d0d);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+  animation: cardFloat 6s ease-in-out infinite;
+  transition: border-color 0.3s ease;
+}
+
+.hero-card:hover {
+  border-color: rgba(197, 244, 103, 0.4);
+  animation-play-state: paused;
+}
+
+.hero-card-top,
+.hero-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.hero-card-top svg {
+  color: #c5f467;
+}
+
+/* Profile initials */
+
+.hero-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 105px;
+  height: 105px;
+  margin: 38px auto 20px;
+  border: 1px solid #47552e;
+  border-radius: 50%;
+  background: #22291a;
+  color: #fff;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.hero-avatar span {
+  color: #c5f467;
+}
+
+.hero-card h2 {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.hero-card > p {
+  color: #999;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Card divider */
+
+.hero-card-divider {
+  height: 1px;
+  background: #303030;
+  margin: 25px 0;
+}
+
+/* Card statistics */
+
+.hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 22px 0;
+}
+
+.hero-stat svg {
+  color: #c5f467;
+  flex-shrink: 0;
+}
+
+.hero-stat div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-stat strong {
+  color: #eee;
+  font-size: 13px;
+}
+
+.hero-stat span {
+  color: #777;
+  font-size: 11px;
+}
+
+/* Card footer */
+
+.hero-card-footer {
+  border-top: 1px solid #303030;
+  padding-top: 20px;
+  margin-top: 28px;
+}
+
+/* ========================================
+   DECORATIVE CIRCLES
+======================================== */
+
+.hero-decoration {
+  position: absolute;
+  border: 1px solid rgba(197, 244, 103, 0.16);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.decoration-one {
+  width: 420px;
+  height: 420px;
+  animation: rotateDecoration 25s linear infinite;
+}
+
+.decoration-two {
+  width: 490px;
+  height: 490px;
+  animation: rotateDecoration 25s linear infinite reverse;
+}
+
+/* ========================================
+   SCROLL INDICATOR
+======================================== */
+
+.hero-scroll {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #777;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-bottom: 25px;
+}
+
+.hero-scroll svg {
+  color: #c5f467;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+.hero-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(181, 243, 107, 0.4);
+  box-shadow: 0 0 25px rgba(181, 243, 107, 0.12);
+}
+
+.hero-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes gradientMove {
+  to {
+    background-position: 250% center;
+  }
+}
+
+@keyframes glowFloat {
+  from {
+    transform: translate(0, 0) scale(0.9);
+  }
+
+  to {
+    transform: translate(-35px, 25px) scale(1.15);
+  }
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes rotateDecoration {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes statusPulse {
+  50% {
+    box-shadow: 0 0 16px #c5f467;
+  }
+}
+
+@keyframes scrollBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 991px) {
+  .hero-title {
+    letter-spacing: -2px;
+  }
+
+  .hero-visual {
+    padding: 30px 0 50px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: clamp(39px, 11vw, 55px);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    gap: 18px;
+  }
+
+  .hero-card {
+    padding: 24px;
+  }
+
+  .decoration-one {
+    width: 300px;
+    height: 300px;
+  }
+
+  .decoration-two {
+    width: 350px;
+    height: 350px;
+  }
+
+  .hero-glow {
+    width: 250px;
+    height: 250px;
+    filter: blur(80px);
+  }
+
+  .hero-socials {
+    margin-top: 35px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section *,
+  .hero-section *::before,
+  .hero-section *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
