@@ -25,6 +25,13 @@ function About() {
     <section className="about-section section-padding" id="about">
       <div className="container">
 
+        <div className="about-banner">
+          <img
+            src="public\images\about-banner.png.png"
+            alt="DadaSaheb Kashid - Frontend Developer"
+          />
+        </div>
+
         <div className="section-heading">
           <span className="section-eyebrow">GET TO KNOW ME</span>
           <h2>

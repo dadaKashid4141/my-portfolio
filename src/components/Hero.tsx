@@ -110,7 +110,7 @@ function Hero() {
               </a>
 
               <a
-                href="https://www.linkedin.com/"
+                href="https://www.linkedin.com/in/dadasaheb-kashid-b182ba263"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"

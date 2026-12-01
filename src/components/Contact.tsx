@@ -10,6 +10,7 @@ import {
   MapPin,
   CheckCircle2,
   AlertCircle,
+  MessageCircle
 } from 'lucide-react';
 import {
   sendContactMessage,
@@ -179,6 +180,24 @@ function Contact() {
                   <span>Email me at</span>
                   <strong>dadakashid01@gmail.com</strong>
                 </div>
+                <ArrowUpRight size={19} />
+              </a>
+
+              <a
+                href="https://wa.me/918308622215"
+                target="_blank"
+                rel="noreferrer"
+                className="contact-info-link"
+              >
+                <div className="contact-info-icon">
+                  <MessageCircle size={20} />
+                </div>
+
+                <div>
+                  <span>WhatsApp me at</span>
+                  <strong>+91 83086 22215</strong>
+                </div>
+
                 <ArrowUpRight size={19} />
               </a>
 
