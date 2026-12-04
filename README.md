@@ -195,4 +195,9 @@ Make sure Firebase CLI is installed and you are logged in before deployment.
 
 ---
 
+
+
+----FOr anything changes---- 
+make changes-> push code -> npm run build ---> firebase deploy --only hosting
+
 Built with React, TypeScript, and Firebase.
