@@ -368,6 +368,40 @@
   display: block;
 }
 
+
+.hero-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 12px 22px;
+  border: 1px solid rgba(197, 244, 103, 0.5);
+  border-radius: 8px;
+  background: rgba(197, 244, 103, 0.08);
+  color: #c5f467;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-resume-btn:hover {
+  background: #c5f467;
+  color: #0b0b0b;
+  border-color: #c5f467;
+  box-shadow: 0 5px 25px rgba(197, 244, 103, 0.15);
+}
+
+.hero-resume-icon {
+  color: #c5f467;
+  transition: all 0.3s ease;
+}
+
+.hero-resume-icon:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
 /* ========================================
    ANIMATIONS
 ======================================== */

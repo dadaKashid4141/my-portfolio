@@ -8,6 +8,7 @@ import {
   Linkedin,
   Code2,
   BriefcaseBusiness,
+  Download
 } from 'lucide-react';
 
 import './Hero.css';
@@ -78,20 +79,33 @@ function Hero() {
             >
               <motion.a
                 href="#projects"
-                className="btn btn-brand"
+                className="hero-resume-btn mt-0"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.96 }}
               >
                 Explore My Work <ArrowUpRight size={18} />
               </motion.a>
-
               <motion.a
+                href="/resume.pdf"
+                download="Dada-Kashid-Resume.pdf"
+                className="hero-resume-btn mt-0"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 1 }}
+                whileHover={{ scale: 1.04, y: -2 }}
+                whileTap={{ scale: 0.96 }}
+              >
+                <Download size={19} />
+                Download Resume
+              </motion.a>
+
+              {/* <motion.a
                 href="#contact"
                 className="hero-secondary-btn"
                 whileHover={{ x: 5 }}
               >
                 Let's Connect
-              </motion.a>
+              </motion.a> */}
             </motion.div>
 
             <motion.div
@@ -117,10 +131,32 @@ function Hero() {
               >
                 <Linkedin size={19} />
               </a>
+              {/* <a
+                href="/resume.pdf"
+                download="Dada-Kashid-Resume.pdf"
+                aria-label="Download Resume"
+                className="hero-resume-icon"
+                title="Download Resume"
+              >
+                <Download size={19} />
+              </a> */}
 
               <span className="social-divider" />
               <span className="hero-social-label">FIND ME ONLINE</span>
             </motion.div>
+            {/* <motion.a
+              href="/resume.pdf"
+              download="Dada-Kashid-Resume.pdf"
+              className="hero-resume-btn"
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1 }}
+              whileHover={{ scale: 1.04, y: -2 }}
+              whileTap={{ scale: 0.96 }}
+            >
+              <Download size={18} />
+              Download Resume
+            </motion.a> */}
           </div>
 
           <div className="col-lg-5 hero-visual mt-5 mt-lg-0">
