@@ -80,10 +80,10 @@ function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Dadasahbe Kashid. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Dadasaheb Kashid. All rights reserved.</p>
 
           <p>
-            Designed & developed with <span> ♥ </span> by Dadasaheb.
+            Designed & developed by Dadasaheb Kashid.
           </p>
 
           <a href="#home" className="back-to-top" aria-label="Back to top">
